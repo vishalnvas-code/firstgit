@@ -1,0 +1,2 @@
+print("add" ,2+2)
+print("Subtraction",2-2)
